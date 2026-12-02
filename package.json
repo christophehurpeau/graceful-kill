@@ -59,7 +59,7 @@
     "eslint": "10.15.0",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "5.1.0"
   },
   "commitlint": {
