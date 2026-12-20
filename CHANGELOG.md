@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [9.2.0](https://github.com/christophehurpeau/graceful-kill/compare/v9.1.0...v9.2.0) (2026-12-20)
+
+### Features
+
+* **deps:** update dependency nightingale-logger to v18 ([#936](https://github.com/christophehurpeau/graceful-kill/issues/936))
+
+### Bug Fixes
+
+* **deps:** update brace-expansion to 5.0.12 ([#982](https://github.com/christophehurpeau/graceful-kill/issues/982))
+* **deps:** update dependency nightingale-logger to ^18.3.0 ([#1009](https://github.com/christophehurpeau/graceful-kill/issues/1009))
+
 ## [9.1.0](https://github.com/christophehurpeau/graceful-kill/compare/v9.0.0...v9.1.0) (2026-06-13)
 
 ### Features
