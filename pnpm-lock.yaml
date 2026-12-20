@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       nightingale-logger:
-        specifier: ^18.2.0
+        specifier: ^18.3.0
         version: 18.3.0
     devDependencies:
       '@pob/eslint-config':

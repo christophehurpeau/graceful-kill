@@ -48,7 +48,7 @@
     "watch": "yarn clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
-    "nightingale-logger": "^18.2.0"
+    "nightingale-logger": "^18.3.0"
   },
   "devDependencies": {
     "@pob/eslint-config": "68.10.0",
