@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [10.0.0](https://github.com/christophehurpeau/graceful-kill/compare/v9.2.0...v10.0.0) (2026-12-25)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** drop Node 22, engines.node is now ^24.24.0 || >=26.15.0
+
+### Features
+
+* **deps:** update nightingale-logger to ^19.0.0 ([#1017](https://github.com/christophehurpeau/graceful-kill/issues/1017))
+
+### Bug Fixes
+
+* **deps:** refresh parse5 ([#1014](https://github.com/christophehurpeau/graceful-kill/issues/1014))
+
+### Miscellaneous Chores
+
+* **deps:** update @pob/root to 30.0.0 ([#1015](https://github.com/christophehurpeau/graceful-kill/issues/1015))
+
 ## [9.2.0](https://github.com/christophehurpeau/graceful-kill/compare/v9.1.0...v9.2.0) (2026-12-20)
 
 ### Features
