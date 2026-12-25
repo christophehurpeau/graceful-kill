@@ -31,7 +31,7 @@
   "scripts": {
     "build": "pnpm run clean:build && rollup --config rollup.config.mjs && pnpm run build:definitions",
     "build:definitions": "tsrs -p tsconfig.json",
-    "clean": "yarn clean:build",
+    "clean": "pnpm run clean:build",
     "clean:build": "pob-esbuild-clean-out dist",
     "format": "oxfmt",
     "format:check": "oxfmt --check .",
@@ -45,7 +45,7 @@
     "test:watch": "TZ=UTC vitest --watch",
     "tsc": "tsrs && tsrs -p tsconfig.tools.json",
     "tsc:go": "tsc && tsc -p tsconfig.tools.json",
-    "watch": "yarn clean:build && rollup --config rollup.config.mjs --watch"
+    "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
     "nightingale-logger": "^18.3.0"
@@ -53,7 +53,7 @@
   "devDependencies": {
     "@pob/eslint-config": "69.0.0",
     "@pob/rollup-esbuild": "13.0.0",
-    "@pob/root": "30.0.0",
+    "@pob/root": "30.1.0",
     "@types/node": "24.19.5",
     "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "5.1.2",
