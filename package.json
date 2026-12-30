@@ -49,7 +49,7 @@
     "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
-    "nightingale-logger": "^19.0.0"
+    "nightingale-logger": "^19.0.1"
   },
   "devDependencies": {
     "@pob/eslint-config": "69.2.0",
